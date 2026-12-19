@@ -11,7 +11,7 @@
 ![Benchmarks](https://img.shields.io/badge/Benchmarks-3%20coupled%20PDEs-3478C4?style=flat-square)
 [![GitHub stars](https://img.shields.io/github/stars/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations?style=flat-square)](https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations/stargazers)
 
-**Ze Tao · Hongfu Zhou · Hanbing Liang · Fujun Liu**
+**Ze Tao **
 
 📄 **Published in *Computers & Mathematics with Applications*, 222 (2026), 201–222.**
 
