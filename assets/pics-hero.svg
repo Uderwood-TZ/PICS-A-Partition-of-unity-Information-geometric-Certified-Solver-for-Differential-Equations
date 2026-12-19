@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="330" viewBox="0 0 1180 330" role="img" aria-labelledby="title description">
+  <title id="title">PICS — Partition-of-unity Information-geometric Certified Solver</title>
+  <desc id="description">Decorative dark-blue scientific project banner with abstract contour lines, cyan and violet accents, and the PICS solver title. The contours are decorative and do not represent numerical results.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071728"/>
+      <stop offset="1" stop-color="#12233b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#53e1db"/>
+      <stop offset="0.55" stop-color="#72a8ff"/>
+      <stop offset="1" stop-color="#a992f9"/>
+    </linearGradient>
+    <radialGradient id="wash">
+      <stop offset="0" stop-color="#197f97" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#197f97" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#a0d4e4" stroke-opacity="0.1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="2" y="2" width="1176" height="326" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1178" height="328" rx="24" fill="url(#background)" stroke="#284765" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <rect x="2" y="2" width="1176" height="326" fill="url(#grid)"/>
+    <ellipse cx="1060" cy="98" rx="440" ry="370" fill="url(#wash)"/>
+    <g fill="none" stroke="url(#accent)" opacity="0.55" stroke-width="2">
+      <path d="M765 326 C822 273 784 201 871 155 S1009 110 1057 44 S1137 -20 1204 3"/>
+      <path d="M802 339 C850 282 817 225 900 184 S1043 138 1084 73 S1157 8 1206 33"/>
+      <path d="M839 351 C891 299 855 253 932 214 S1070 168 1113 108 S1175 45 1226 70"/>
+      <path d="M875 356 C923 320 894 281 966 244 S1097 200 1145 140 S1204 81 1240 105"/>
+      <path d="M917 364 C954 337 935 309 997 274 S1123 237 1173 178 S1230 123 1260 143"/>
+    </g>
+    <g transform="translate(957 160)" fill="none" stroke="#7acfe1" stroke-opacity="0.45">
+      <circle r="68" stroke-dasharray="4 7"/>
+      <circle r="43" stroke-opacity="0.4"/>
+      <circle cx="38" cy="-34" r="5" fill="#93e7ff" stroke="none"/>
+      <circle cx="-48" cy="38" r="4" fill="#ac91fb" stroke="none"/>
+    </g>
+  </g>
+  <text x="64" y="66" fill="#9bd6e5" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3">COMPUTATIONAL PHYSICS • SCIENTIFIC MACHINE LEARNING</text>
+  <text x="60" y="180" fill="#f6fbff" font-family="Segoe UI, Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-5">PICS</text>
+  <rect x="65" y="198" width="118" height="5" rx="2" fill="url(#accent)"/>
+  <text x="64" y="240" fill="#d6eaf5" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600">Partition-of-unity Information-geometric Certified Solver</text>
+  <text x="65" y="278" fill="#a7c4d8" font-family="Segoe UI, Arial, sans-serif" font-size="23">Structure-aware computation for coupled partial differential equations</text>
+</svg>
